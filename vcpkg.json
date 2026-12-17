@@ -1,0 +1,21 @@
+{
+  "name": "company-project",
+  "version-string": "1.0.0",
+  "builtin-baseline": "a7d69e34582b87f7ccb8d348a053af6b57cacbcc",
+  "dependencies": [
+    {
+      "name": "onnxruntime",
+      "default-features": false,
+      "features": [
+        "cuda"
+      ]
+    }
+  ],
+  "overrides": [
+    {
+      "name": "onnxruntime",
+      "version": "1.32.0",
+      "port-version": 1
+    }
+  ]
+}
