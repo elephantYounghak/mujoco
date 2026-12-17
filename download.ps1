@@ -11,7 +11,8 @@ $CudnnSha256 = '88f72bd1ce384197cedbc68496c6052d7ff0bd9fd0b3c74470402cf737507e06
 
 $tools = @(
     @{ Id = 'Git.Git'; Command = 'git' },
-    @{ Id = 'Kitware.CMake'; Command = 'cmake' }
+    @{ Id = 'Kitware.CMake'; Command = 'cmake' },
+    @{ Id = 'Ninja-build.Ninja'; Command = 'ninja' }
 )
 
 function Update-SessionPath {
@@ -117,6 +118,7 @@ if (-not $cudnnReady) {
 
 Write-Host "git:   $((Get-Command git).Source)"
 Write-Host "cmake: $((Get-Command cmake).Source)"
+Write-Host "ninja: $((Get-Command ninja).Source)"
 Write-Host "vcpkg: $vcpkgRoot"
 Write-Host "cuda:  $CudaVersion ($cudaNvcc)"
 Write-Host "cudnn: $CudnnVersion"
